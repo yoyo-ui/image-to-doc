@@ -27,3 +27,17 @@ Needs Node with `docx`, LibreOffice and Poppler.
 
 ## 4. Check and deliver
 Look at the rendered page: orientation, fit, column order, side of the signature. Send the PDF and the DOCX, and ask the user to verify names and numbers, especially in medical, money or legal documents.
+
+## Clean redesign mode (PDF)
+Use when the user wants the result to look like an original published file, not a scan.
+
+- Design from zero in HTML and CSS. No crops or scraps of the scan.
+- Keep the same page breaks, question order, numbering, colors and heading style. Copy the text exactly.
+- Drop scan leftovers: cut-off lines, scanner stamps, viewer counters, headings with nothing under them. Tell the user what was dropped.
+- Do not redraw publisher logos, ads or illustrations. Draw only generic shapes and add a plain source line.
+
+Write a spec like `examples/clean.json`, then:
+
+    python3 scripts/clean.py spec.json out.pdf
+
+Needs Python with Playwright (Chromium) and Poppins (or a fallback font). It warns when a page overflows. Render the PDF and check every page before sending. This mode outputs PDF only; say so.

@@ -1,0 +1,4 @@
+{"orientation":"portrait","source":"Sample",
+ "pages":[[{"type":"banner","text":"General Exercises"},{"type":"heading","number":5,"text":"Circle the correct word."},
+ {"type":"questions","items":["The sky is [blue - green].","A cat can [fly - run]."]},
+ {"type":"heading","text":"أجب عن الأسئلة"},{"type":"questions","items":["ما لون السماء؟"],"answer_lines":true}]]}
